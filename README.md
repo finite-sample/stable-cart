@@ -1,5 +1,5 @@
 <!-- py-canon:title:start -->
-# stable cart: how much do your predictions change when you refit?
+# stable-cart: choose models whose predictions hold up when you refit
 <!-- py-canon:title:end -->
 
 [![PyPI](https://img.shields.io/pypi/v/stable-cart.svg)](https://pypi.org/project/stable-cart/)
